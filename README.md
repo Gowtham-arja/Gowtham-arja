@@ -84,6 +84,15 @@ I’m a final-year B.Tech student at NIT Agartala, passionate about software dev
 - Real-time **WebSocket dashboard** for live queue depth and worker health monitoring
 
 ---
+### 🏥 [NeuraRoute – Offline AI-Powered Patient Safety System](https://github.com/Gowtham-arja/)
+> An AI safety system designed to help nurses monitor multiple patients, even during network or device failures with **Python, MQTT, IoT, ESP32, WebSockets**
+
+- Developed telemetry collection and device integration for patient monitoring.
+- Designed a multi-level failover architecture across Cloud, Laptop, Phone and Arduino.
+- Implemented MQTT-based communication and Wi-Fi WebSocket connectivity for device coordination.
+- Built to maintain critical monitoring functionality during connectivity failures.
+
+---
 ### 🤖 [ReplyMate](https://github.com/Gowtham-arja/ReplyMate)
 > AI-powered reply generation tool built with **Spring Boot + React + Docker**
 
