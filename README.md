@@ -99,14 +99,6 @@ I’m a final-year B.Tech student at NIT Agartala, passionate about software dev
 - Helps build intuition for algorithm complexity and behavior
 ---
 
-### ⚙️ Mini Online Code Judge *(In Progress)*
-> Scalable code execution engine inspired by LeetCode/HackerRank
-
-- Docker-based sandboxed code execution per submission
-- Async job queue for handling concurrent judge requests
-- REST API backend · Verdict engine (AC / WA / TLE / RE)
-
-
 ## 🏅 Achievements & Activities
 
 - 🎃 **Hacktoberfest** open source contributor
