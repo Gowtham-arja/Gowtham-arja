@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-  🌐 <a href="https://gowtham-arja.vercel.app/" target="_blank"><b>View My Portfolio</b></a>
+  🌐 <a href="https://gowtham-arja.vercel.app/"><b>View My Portfolio</b></a>
 </p>
 
 ---
