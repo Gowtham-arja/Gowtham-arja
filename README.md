@@ -21,6 +21,12 @@ Here are some ideas to get you started:
   Final Year B.Tech @ NIT Agartala · Targeting SDE Roles · Open Source Contributer
 </p>
 
+<p align="center">
+  <a href="https://your-portfolio-link.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-6DB33F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
 ---
 
 ## 🧑‍💻 About Me
